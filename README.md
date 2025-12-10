@@ -58,10 +58,6 @@ This is an Elearning Platform built using the MERN (MongoDB, Express.js, React.j
 
 ## Installation
 
-1. Clone the repository:
-
-```bash
-https://github.com/Sai-Chakradhar-Mahendrakar/Elearning-Platform-Using-MERN.git
 ```
 
 2. Navigate to the project directory:
